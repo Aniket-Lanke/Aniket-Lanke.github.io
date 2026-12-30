@@ -4,6 +4,23 @@
 
 const PROJECTS = [
   {
+    id: 'supply-chain-dashboard',
+    title: 'Supply Chain & Operations Control Tower',
+    category: 'bi',
+    categoryLabel: 'BI & Dashboards',
+    featured: true,
+    metric: '4-Page Power BI',
+    shortDesc:
+      'Executive 4-page Power BI dashboard (PBIP/PBIR/TMDL) tracking global sales, delivery SLAs, profitability, and fraud risk across the DataCo Supply Chain star schema.',
+    highlights: [
+      'Modeled the DataCo SMART Supply Chain schema (53 columns) into a clean Star Schema using Power Query (M) with Windows-1252 encoding fixes and PII removal.',
+      'Authored 35+ DAX measures in organized display folders (Sales, SLA Delivery, Risk, Time Intelligence, and dynamic Red/Amber/Green conditional formatting).',
+      'Designed a custom Light Corporate theme JSON, pixel-exact 1280x720 card background frames, synced slicers, clickable sidebar navigation, and an offline HTML prototype.'
+    ],
+    tags: ['Power BI', 'DAX', 'Power Query', 'Star Schema', 'PBIP / TMDL', 'HTML / CSS / JS'],
+    github: 'https://github.com/Aniket-Lanke/supply-chain-powerbi-dashboard'
+  },
+  {
     id: 'sales-dashboard',
     title: 'Sales Performance Analytics Dashboard',
     category: 'bi',
